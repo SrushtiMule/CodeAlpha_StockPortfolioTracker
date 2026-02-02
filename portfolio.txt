@@ -1,0 +1,2 @@
+Stock: TSLA, Quantity: 25, Total: $6250
+Stock: TSLA, Quantity: 35, Total: $8750
